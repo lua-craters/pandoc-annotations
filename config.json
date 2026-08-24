@@ -1,7 +1,7 @@
 {
   "$schema": "https://raw.githubusercontent.com/LuaLS/vscode-lua/master/setting/schema.json",
   "name": "Pandoc Annotations",
-  "description": "LLS Addon for Pandoc (Legacy Manual Install)",
+  "description": "LLS Addon for Pandoc (Legacy Manual Installation)",
   "words": [
     "function[%s]+(Str|Para|Div|Header|CodeBlock|Image|Link)[%s]?%(",
     "pandoc%.utils%.",
