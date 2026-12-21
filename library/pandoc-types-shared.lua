@@ -69,6 +69,8 @@
 
 ---@alias VerbosityLevelType "INFO"|"WARNING"|"ERROR"
 
+---@alias XdgDirectoryType "config"|"data"|"cache"|"state"|"datadirs"|"configdirs"
+
 ---@class WithAttr
 ---@field attr Attr The primary attributes object.
 ---@field attributes table<string,string> Alias for attr.attributes.
