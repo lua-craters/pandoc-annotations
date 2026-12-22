@@ -69,6 +69,8 @@
 
 ---@alias VerbosityLevelType "INFO"|"WARNING"|"ERROR"
 
+---@alias XdgDirectoryType "config"|"data"|"cache"|"state"|"datadirs"|"configdirs"
+
 ---@class WithAttr
 ---@field attr Attr The primary attributes object.
 ---@field attributes table<string,string> Alias for attr.attributes.
@@ -108,7 +110,7 @@
 ---@field reference_location? ReferenceLocationType Location of footnotes and references for writing markdown; one of `end-of-block`, `end-of-section`, `end-of-document`. The common prefix may be omitted when setting this value.
 ---@field section_divs? boolean Put sections in div tags in HTML.
 ---@field setext_headers? boolean Use setext headers for levels 1-2 in markdown.
----@field slide_level integer Force header level of slides.
+---@field slide_level? integer Force header level of slides.
 ---@field tab_stop? integer Tab stop for conversion btw spaces and tabs.
 ---@field table_of_contents? boolean Include table of contents.
 ---@field template? Template Template to use.
